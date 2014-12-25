@@ -1,0 +1,15 @@
+Tiếng anh hiện đang là ngôn ngữ toàn cầu, đặc biệt tiếng anh rất cần thiết cho người đi làm bởi nó là ngôn ngữ chính trong các công ty đa quốc gia, công ty nước ngoài. Bạn đang phân vân không biết học từ đâu để mình có thể giao tiếp nhuần nhuyễn bằng tiếng anh? Câu trả lời đơn giản là bạn hãy học [tieng anh giao tiep thong dung](http://aroma.vn/tieng-anh-giao-tiep-thong-dung/) dành cho người đi làm.
+Chủ động giao tiếp bằng tiếng anh.
+Bạn thường thấy ở Việt Nam câu chào cửa miệng thường là câu hỏi ai đó “ăn cơm chưa?”. Đó là ở Việt Nam nhưng khi bạn gặp người nước ngoài bạn không thể chào họ bằng câu “ Do you have a lunch?” mà thay vào đó bạn phải chào theo cách họ chào nhau như “Good morning!”, hay “Have a nice day”. Chủ động giao tiếp với người nước ngoài sẽ làm cho bạn nhận ra sự khác biệt trong cách giao tiếp hàng ngày của họ. Đồng thời bạn sẽ học được những cụm từ giao tiếp, hay những cụm từ thông thường hay dùng trong công việc.
+
+Học những cụm từ thông dụng trong giao tiếp.
+Để sử dụng tiếng anh giao tiếp thông dụng thì bạn nên học những cụm từ thông dụng trong giao tiếp. Đừng nên học những cụm từ quá academic mà thay vào đó bạn hãy học những cụ thừ thông dụng cho người đi làm. Như vậy những từ bạn học sẽ vừa có ích cho công việc của bạn mà lại vừa dễ học, dễ có điều kiện thực hành. Ngoài ra để hiểu đúng cách dùng của từ thì bạn nên tra từ đó bằng từ điển Anh – Anh. Nếu bạn là người kinh doanh hay dân văn phong thì cuốn Oxford Learner Pocket Dictionary of Business English sẽ rất phù hợp với bạn.
+
+Tham gia các câu lạc bộ nói tiếng anh hay sự kiện quốc tế.
+Một cách hay để thực hành tiếng anh giao tiếp thông dụng cho bạn đó là bạn hãy tham gia câu lạc bộ nói tiếng anh hoặc các sự kiện quốc tế. Bạn hãy để mình hòa nhập với môi trường tiếng anh, nói chuyện với những người bạn trong câu lạc bộ bằng tiếng anh. Như vậy bạn sẽ hoc được cách nói chuyện tự nhiên và luyện tập phản xạ tiếng anh của mình. Bạn hoàn toàn có thể đăng kí tham gia một sự kiện quốc tế như tham dự một buổi hội thảo quốc thế trong lĩnh vực mình làm việc. Tham dự những buổi hội thảo như vậy bạn hoàn toàn có thể học được cách người nước ngoài thuyết trình, trình bày ý kiến…Chắc chắn đây sẽ là những trải nghiệm thú vị cho bạn trong việc học tiếng anh.
+
+Trên đây là những cách học [tiếng anh giao tiếp thông dụng](http://geography-vnu.edu.vn/hoc-tieng-anh/hoc-cac-mau-cau-tieng-anh-thong-dung-cung-aroma.html) khá hữu ích mà bạn có thể tham khảo để tìm cho mình cách học phù hợp nhất. Hãy chứng tỏ rằng bạn không chỉ là người làm việc giỏi mà còn là người giao tiếp tiếng anh cực nhuần nhuyễn.
+
+
+Nội dung khác liên quan:
+[Tuyển giao viên tiếng anh](http://aroma.vn/giao-vien-day-tieng-anh/)
