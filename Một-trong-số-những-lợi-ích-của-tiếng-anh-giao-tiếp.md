@@ -1,4 +1,4 @@
-Nếu bạn có thể sử dụng thành thạo tiếng anh giao tiếp bạn sẽ như thế nào? Không biết đã bao giờ bạn nghĩ tới vấn đề đó chưa?
+Nếu bạn có thể sử dụng thành thạo [tiếng anh giao tiếp](http://aroma.vn/tieng-anh-giao-tiep/) bạn sẽ như thế nào? Không biết đã bao giờ bạn nghĩ tới vấn đề đó chưa?
 
 ![Tiếng anh giao tiếp](http://aroma.vn/b/aroma-tieng-anh-cho-nguoi-di-lam.jpg)
 
