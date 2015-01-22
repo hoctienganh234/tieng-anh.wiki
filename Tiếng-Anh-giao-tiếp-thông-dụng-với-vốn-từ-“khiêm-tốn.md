@@ -1,0 +1,13 @@
+Nhiều người không thể giao tiếp tiếng Anh thông thạo luôn nghĩ rằng mình không có vốn từ vựng đủ lớn. Trên thực tế, điều này là không sai. Không ai có thể nói trôi chảy mà không có vốn từ vựng tiếng Anh tối thiểu. Tuy nhiên, người học hoàn toàn có thể nói trôi tốt kể cả  khi chưa có vốn từ đầy đủ. Hôm nay, AROMA sẽ chia sẻ cho các bạn phương pháp vận dụng tiếng Anh giao tiếp thông dụng với vốn từ hạn chế. ( tham khảo thêm [tại đây](http://aroma.vn/tieng-anh-giao-tiep-thong-dung/))
+Nghĩ bằng tiếng Anh:
+Kể cả khi vốn từ của bạn có hạn, không bao giờ được giới hạn bản thân bằng cách suy nghĩ từ tiếng mẹ đẻ. Hầu hết những người học tiếng Anh theo cách truyền thống đều sử dụng ngôn ngữ của họ để dịch các từ vựng mới, cũng như tất cả các loại tài liệu viết hoặc nói. Tuy nhiên, trong tiếng Anh, bạn sẽ không thể tìm được từ chính xác để diễn tả điều bạn muốn nói như tiếng mẹ đẻ . Hãy tập suy nghĩ bằng tiếng Anh, điều này cũng giúp bạn phản xạ tốt hơn trong giao tiếp. Kể cả khi vốn từ của bạn hạn hẹp, cách bạn phản xạ nhanh cũng giúp bạn gây được cảm tình từ người đối diện, và “đánh lừa” họ rằng vốn từ của bạn đủ tốt. Việc nghĩ bằng tiếng Anh cũng giúp người học học từ mới nhanh hơn - một trong những điều cần thiết nhất nếu bạn muốn tăng cường tiếng anh giao tiếp thông dụng trong thời gian ngắn.
+Dùng những từ đồng nghĩa:
+Một trong những cách hữu hiệu để che lấp đi việc thiếu từ  là hãy chuyển một khái niệm phức tạp thành đơn giản hơn với những từ đơn giản. Ví dụ, bạn có thể không biết từ “tiến bộ” (progress) trong tiếng Anh, nhưng có thể diễn đạt nó bằng “getting better through a series of events” v.v.. Đối với những người mới học, đây còn là một cách để học được những cụm từ và trau dồi sự ứng dụng ngôn ngữ. Cách này cũng có thể ứng dụng nếu bạn không biết chính xác nghĩa của từ mình định sử dụng.
+>>> [Thiếu tự tin trong giao tiếp thông dụng](http://tienganh-giaotiep.blogspot.com/2014/05/thieu-tu-tin-trong-giao-tiep-thong-dung.html)
+Dùng các từ nối:
+Từ nối luôn là công cụ quan trọng để đối phương hiểu được điều bạn muốn nói trong một cuộc đối thoại. Đặc biệt, với những người mới học, các từ nối sẽ tạo nên logic trong từng câu. Kể cả khi bạn nói không quá lưu loát, dùng những từ nối như Firstly, Secondly,… hay đơn giản hơn là In the end, Both, Although… sẽ giúp cho người đối diện dễ theo dõi và hiểu được điều bạn muốn nói. Bạn có thể tìm rất nhiều từ nối trên Internet để ứng dụng vào bài nói của mình.
+Hy vọng 3 “chìa khóa” mà AROMA cung cấp sẽ giúp bạn thêm khả năng tiếng Anh giao tiếp thông dụng.
+ 
+
+Nội dung khác liên quan:
+**[Trung tâm tiếng anh tại Hà Nội](http://ktvntd.edu.vn/tieng-anh/aroma-trung-tam-tieng-anh-uy-tin-tai-ha-noi.html)**
