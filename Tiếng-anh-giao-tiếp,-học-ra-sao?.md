@@ -1,0 +1,13 @@
+Tiếng Anh là chìa khóa để chúng ta có thể mở cánh cửa hội nhập với thế giới. Tầm quan trọng của tiếng anh càng được chứng tỏ khi ngày càng nhiều người tìm đến các khóa học tiếng anh giao tiếp.Tuy nhiên chưa phải ai cũng đạt được hiệu quả khi hoàn thành khóa học.
+
+Tiếng anh không chỉ là một môn học mà còn là công cụ giao tiếp hữu hiệu hàng ngày trong đời sống cũng như công việc và học tập bởi tiếng anh đã được chọn làm ngôn ngữ quốc tế. Vậy nên việc học tiếng anh giao tiếp đang là một mối quan tâm lớn của nhiều người trong nhiều độ tuổi từ trẻ em đến học sinh, sinh viên, người đi làm; và ngành nghề từ doanh nhân, luật sư, bác sỹ, tổng đài viên…
+
+Nhiều người tìm đến những [khoa hoc tieng anh giao tiep](https://ahoctienganh.wordpress.com/2015/02/03/lua-chon-mot-khoa-hoc-tieng-anh-giao-tiep-phu-hop/) của các trung tâm lớn, uy tín với chất lượng tốt, chi phí cao nhưng chính điều đó đã tạo cho họ tâm lý chủ quan. Đừng nghĩ rằng khi tham gia những khóa học cao cấp bạn sẽ chắc chắn có được một kết quả như ý mà điều quan trọng là sự nỗ lực của chính bạn. Các khóa học sẽ tạo điều kiện tốt nhất về phương thức truyền đạt, nội dung bài học như một công cụ mà bạn mới là người sử dụng các công cụ đó ra sao để có ích cho bạn. Ngoài sự quyết tâm, bạn cần có cách tiếp cận đúng với môn học này. Mình xin đưa ra một số vấn đề để các bạn tham khảo :
+ 
+Thứ nhất, hệ thống ngữ âm Tiếng Việt rất khác với hệ thống ngữ âm của Tiếng Anh. Trong tiếng Anh có số lượng âm tiết rất đa dạng và người nói phải chú ý trọng âm của những từ đa âm tiết bởi khi nói một từ sai trọng âm, người nghe có thể không hiểu hoặc hiểu sai sang từ khác. Vì vậy để nói tốt tiếng anh tốt bạn phải có âm chuẩn .Bộ âm và [cách phát âm Tiếng Anh](http://aroma.vn/cach-phat-am-tieng-anh/) khác với Tiếng Việt đòi hỏi bạn phải có thời gian luyện tập mỗi ngày. Hãy bắt đầu với những ngữ âm và từ ngữ đơn giản, tra từ điển để biết cách đọc và phát âm nó thật chính xác nhé !
+
+Thứ hai, phần lớn người Việt học tiếng anh thường tiếp xúc với tiếng Anh chỉ qua những câu trúc ngữ pháp, những từ mới được học thuộc lòng trong sách vở mà không sử dụng các tài liệu thực tế như phim, sách, các bài hát, câu chuyện. Điều này làm chúng ta khó để ứng dụng những gì đã học vào thực tế bởi giao tiếp thường ngày không phức tạp và quá chú trọng đến ngữ pháp như khi viết, bạn nên sử dụng những mẫu câu đơn giản nhưng truyền tải đầy đủ ý nghĩa, rõ ràng thay vì sử dụng những từ ngữ hoa mỹ, “đao to búa lớn” hay những cấu trúc ngữ pháp phức tạp, dài dòng. Chúc bạn có một phương pháp học tốt và đạt hiệu quả cao!
+
+
+Nội dung khác liên quan:
+[Những điều cần lưu ý khi học tiếng anh](http://ktvntd.edu.vn/tieng-anh/nhung-dieu-can-luu-y-khi-chon-khoa-hoc-tieng-anh.html)
